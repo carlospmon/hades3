@@ -1,0 +1,266 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-image: linear-gradient(rgba(163, 115, 137, 0.5), rgba(163, 115, 137, 0.5)), url('../hades.img/imagemdefundo.png');
+    background-size: cover;
+    background-attachment: fixed;
+    color: #000;
+}
+
+header {
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #2003277c; 
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li a {
+    color: #000;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+nav ul li a:hover {
+    color: #602958;
+}
+
+
+.caixa-rosa {
+    background-color: #df7ae6; 
+    border-radius: 20px;
+    padding: 30px;
+}
+
+.caixa-verde {
+    background-color: #72bdae; 
+    border-radius: 20px;
+    padding: 20px;
+}
+
+.faixa-escura {
+    width: 100%;
+    height: 40px;
+    background-color: #2b2b2b;
+    margin: 50px 0;
+}
+
+
+h1 {
+    color: #4a1515;
+    font-size: 3rem;
+    margin: 20px 50px 40px 50px;
+}
+
+.parte1 {
+    display: flex;
+    align-items: flex-start;
+    gap: 50px;
+    padding: 0 50px;
+    margin-bottom: 50px;
+}
+
+.texto1 {
+    width: 60%;
+}
+
+.texto1 h2 {
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+}
+
+.texto1 p {
+    margin-bottom: 15px;
+    line-height: 1.5;
+    font-size: 15px;
+}
+
+.img1 {
+    width: 30%;
+}
+
+.img1 img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.parte2 {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 0 50px;
+}
+
+.img2 {
+    width: 30%;
+}
+
+.img2 img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.texto2 {
+    width: 60%;
+}
+
+.texto2 h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+}
+
+.texto2 p {
+    line-height: 1.5;
+    font-size: 15px;
+}
+
+.secao-referencias {
+    padding: 0 50px;
+}
+
+.secao-referencias h2 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+}
+
+.intro-ref {
+    width: 40%;
+    margin-bottom: 40px;
+    line-height: 1.4;
+    display: flex;
+}
+
+.img-cerberus {
+    width: 30%;
+}
+
+.layout-tres-colunas {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 30px;
+}
+
+.coluna-texto {
+    width: 30%;
+}
+
+.coluna-texto h3 {
+    margin-top: 80px;
+    margin-bottom: 10px;
+    font-size: 2rem;
+}
+
+.coluna-texto ul {
+    list-style-position: inside;
+    margin-bottom: 10px;
+    font-size: 20px;
+    line-height: 1.4;
+}
+
+.coluna-texto ol {
+    list-style-position: inside;
+    margin-bottom: 10px;
+    font-size: 20px;
+    line-height: 1.4;
+}
+
+
+.coluna-imagens-meio {
+    width: 25%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; 
+    gap: 15px;
+    margin-right: 200px;
+}
+
+.coluna-imagens-meio img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+.coluna-imagem-grande {
+    width: 40%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.coluna-imagem-grande img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.secao-caracteristicas {
+    padding: 0 50px 50px 50px;
+}
+
+.secao-caracteristicas h2 {
+    font-size: 1.8rem;
+    margin-bottom: 80px;
+    text-align: center;
+    width: 40%; 
+}
+
+.layout-tabela {
+    display: flex;
+    gap: 50px;
+    align-items: flex-start;
+}
+
+.container-tabela {
+    width: 70%;
+    padding: 0;
+    overflow: hidden; 
+}
+
+.container-tabela table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+.container-tabela td {
+    border: 2px solid #000;
+    padding: 30px;
+    font-size: 1.2rem;
+}
+
+
+.container-tabela table tr:first-child td { border-top: none; }
+.container-tabela table tr:last-child td { border-bottom: none; }
+.container-tabela table tr td:first-child { border-left: none; }
+.container-tabela table tr td:last-child { border-right: none; }
+
+.img-final {
+    width: 40%;
+}
+
+.img-final img {
+    width: 70%;
+    border-radius: 10px;
+}
+
+footer {
+    background-color: #5e342069;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    color: #000000;
+    font-size: 14px;
+}
